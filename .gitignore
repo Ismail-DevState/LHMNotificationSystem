@@ -1,0 +1,12 @@
+
+# Maven build output
+target/
+
+# NetBeans private settings
+nbproject/private/
+nb-configuration.xml
+nbactions.xml
+
+# OS files
+Thumbs.db
+.DS_Store
